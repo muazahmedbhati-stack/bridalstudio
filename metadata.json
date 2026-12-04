@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Atelier",
+  "description": "Bespoke hair, skin, and signature bridal studio crafted for timeless, effortless elegance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
